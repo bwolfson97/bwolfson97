@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-I'm Brandon Wolfson, a SWE who does machine learning and data sciencey stuff too! I attended UCLA where I studied computational math and performed improv comedy! 🎭
+I'm Brandon Wolfson, an AI researcher at Meta. I attended UCLA where I studied computational math. Outside of work, I was really into improv comedy for 10+ years, and did some acting. 🎭
 
 - ⚡ Fun fact: I won a sailboat on The Price is Right! ⛵
 
