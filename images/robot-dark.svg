@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240" role="img" aria-label="A hand-drawn robot sitting on a wobbly line">
+<filter id="w" x="-15%" y="-15%" width="130%" height="130%"><feTurbulence baseFrequency=".018" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="7"/></filter>
+<style>.d *{fill:none;stroke:#f0f6fc;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}.d .f{fill:#0d1117}.d .k{fill:#f0f6fc}</style>
+<path d="M6 168q13-9 26 0t26 0q13-9 26 0t26 0q13-9 26 0t26 0q13-9 26 0t26 0q13-9 26 0t26 0q13-9 26 0t26 0q13-9 26 0t26 0q13-9 26 0t26 0q13-9 26 0t26 0q13-9 26 0t26 0q13-9 26 0t26 0q13-9 26 0t26 0q13-9 26 0t26 0q13-9 26 0t26 0q13-9 26 0t26 0" fill="none" stroke="#f0f6fc" stroke-width="3" stroke-linecap="round"/>
+<g class="d" transform="translate(570 6) scale(.9)"><g filter="url(#w)">
+<path d="M95 30V14"/><circle class="k" cx="95" cy="11" r="5"/><rect class="f" x="48" y="30" width="94" height="76" rx="12"/>
+<circle class="f" cx="76" cy="56" r="11"/><circle class="f" cx="114" cy="56" r="11"/><circle class="k" cx="73" cy="59" r="3"/><circle class="k" cx="111" cy="59" r="3"/><path d="M80 76q15 14 30 0"/>
+<path d="M95 106v14"/><rect class="f" x="60" y="120" width="70" height="64" rx="7"/><path d="M72 138h28v18H72zM112 140h6M112 152h6"/>
+<path d="M60 136q-28 10-24 48M130 136q36-8 36-56M158 72l8 8 9-9M80 184v44h-15M112 184q8 22 3 42h15"/>
+</g></g></svg>
