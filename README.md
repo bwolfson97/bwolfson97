@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-I'm Brandon Wolfson, an AI researcher at Meta. I attended UCLA where I studied computational math. Outside of work, I was really into improv comedy for 10+ years, and did some acting. 🎭
+I'm Brandon Wolfson, an AI researcher at Meta, Ex-Google. I attended UCLA where I studied computational math. Outside of work, I was really into improv comedy for 10+ years, and did some acting. 🎭
 
 - ⚡ Fun fact: I won a sailboat on The Price is Right! ⛵
 
